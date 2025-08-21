@@ -339,3 +339,6 @@ For support and questions:
 **🎵 Built with ❤️ for the "Sing with Me" community! 🎵**
 
 *Connecting hearts through music and technology.*
+
+Need more troubleshooting with cloning and pulling - JKNF
+I'll support you.
